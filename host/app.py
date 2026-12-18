@@ -1,6 +1,7 @@
-"""Mock LIMS host for the RAG sidecar demo.
+"""Mock host application for the RAG sidecar demo.
 
-Stands in for a real LIMS web application so the repository runs on its own:
+Stands in for the real web application the help panel is embedded in, so the repository runs on its own.
+The example domain is QA shipment checks; any system with sessions, menu permissions and sites fits the same shape:
   - a session per demo user (no passwords: pick a user on the page), each with a site and menu permissions
   - a "shipment check" screen whose rows are scoped to the user's site
   - /api/rag/*: proxies the help panel to the sidecar after the session check, forwarding site + session cookie
@@ -32,7 +33,7 @@ USERS = {
 }
 SESSIONS: dict[str, str] = {}  # session id -> user id (in memory; restart = everyone logs in again)
 
-app = FastAPI(title="Mock LIMS host")
+app = FastAPI(title="Mock host application")
 app.mount("/static", StaticFiles(directory=HERE / "static"), name="static")
 
 
@@ -100,16 +101,16 @@ def rag_ask(request: Request, body: dict = Body(...)):
                           "cookie": f"SESSION={request.cookies['SESSION']}"}, 300)
 
 
-@app.post("/api/rag/methods")
-def rag_methods(request: Request):
+@app.post("/api/rag/extract/sources")
+def rag_extract_sources(request: Request):
     current_user(request)
-    return relay("/methods", {}, 10)
+    return relay("/extract/sources", {}, 10)
 
 
-@app.post("/api/rag/spec")
-def rag_spec(request: Request, body: dict = Body(...)):
+@app.post("/api/rag/extract")
+def rag_extract(request: Request, body: dict = Body(...)):
     uid, _ = current_user(request)
-    return relay("/spec", {"method": body.get("method"), "llm": body.get("llm"), "user": uid}, 300)
+    return relay("/extract", {"source": body.get("source"), "llm": body.get("llm"), "user": uid}, 300)
 
 
 # ---------- tool gateway (called back by the sidecar with the user's cookie) ----------

@@ -10,12 +10,6 @@ import httpx
 
 log = logging.getLogger("rag.tools")
 
-SYSTEM_HINT = (
-    " 목록·건수·집계·특정 의뢰의 점검 결과처럼 LIMS 데이터가 필요한 질문은 도구로 조회해 답한다. "
-    "건수와 집계는 도구 결과의 count·summary 를 그대로 쓰고 문서 근거로 추정하지 않는다. "
-    "도구 결과의 출처는 '도구 조회(메뉴명)'라고 쓴다. "
-    "도구가 권한 없음(denied)을 돌려주면 그 메뉴 권한이 없어 조회할 수 없다고만 답하고 다른 도구나 문서로 우회해 그 데이터를 만들어 내지 않는다."
-)
 
 
 def catalog(base_url, cookie):
