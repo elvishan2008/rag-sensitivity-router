@@ -1,5 +1,7 @@
 # rag-sensitivity-router
 
+**한국어** | [English](README.en.md)
+
 업무 시스템 화면에 붙이는 **AI 도움말 패널** 프로토타입입니다.
 질문과 근거 자료, 도구 조회 결과의 **민감 등급을 판정해 답변 모델을 고릅니다.**
 일반 질문은 Claude API가 답하고, 인사·개인 식별·건강 정보가 섞이면 외부로 보내지 않고 로컬 LLM(Ollama Qwen)이 답합니다.
