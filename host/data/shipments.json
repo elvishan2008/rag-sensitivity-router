@@ -1,0 +1,5102 @@
+[
+ {
+  "request_no": "DEMO-Q2607-001",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2607045",
+  "date": "2026-07-04",
+  "qty": 10,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2608-002",
+  "site": "PLANT-B",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2608085",
+  "date": "2026-08-08",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-003",
+  "site": "PLANT-B",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2607053",
+  "date": "2026-07-05",
+  "qty": 40,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "보류",
+    "reason": "시험 번호 확인 중",
+    "remark": "시험 번호 확인 중"
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "보류",
+  "status": "출하 종료 안 함"
+ },
+ {
+  "request_no": "DEMO-Q2610-004",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2610125",
+  "date": "2026-10-12",
+  "qty": 120,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-005",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2608071",
+  "date": "2026-08-07",
+  "qty": 120,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2609-006",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2609194",
+  "date": "2026-09-19",
+  "qty": 10,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-007",
+  "site": "PLANT-B",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2611231",
+  "date": "2026-11-23",
+  "qty": 20,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-008",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2607055",
+  "date": "2026-07-05",
+  "qty": 120,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-009",
+  "site": "PLANT-A",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2611295",
+  "date": "2026-11-29",
+  "qty": 60,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "부적합",
+    "reason": "출고 수량 60 박스가 출하 요청 70 박스와 다름",
+    "remark": "출고 수량 60 박스가 출하 요청 70 박스와 다름"
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2608-010",
+  "site": "PLANT-A",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2608056",
+  "date": "2026-08-05",
+  "qty": 120,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2609-011",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2609235",
+  "date": "2026-09-23",
+  "qty": 60,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-012",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2607019",
+  "date": "2026-07-01",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "부적합",
+    "reason": "유효 기한 표기 오류(표시안과 다름)",
+    "remark": "유효 기한 표기 오류(표시안과 다름)"
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2607-013",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2607291",
+  "date": "2026-07-29",
+  "qty": 10,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "부적합",
+    "reason": "일탈 DV-DEMO-013 미종결",
+    "remark": "일탈 DV-DEMO-013 미종결"
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2607-014",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2607125",
+  "date": "2026-07-12",
+  "qty": 10,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2609-015",
+  "site": "PLANT-B",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2609224",
+  "date": "2026-09-22",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-016",
+  "site": "PLANT-A",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2608237",
+  "date": "2026-08-23",
+  "qty": 10,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "부적합",
+    "reason": "유효 기한 표기 오류(표시안과 다름)",
+    "remark": "유효 기한 표기 오류(표시안과 다름)"
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2610-017",
+  "site": "PLANT-B",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2610096",
+  "date": "2026-10-09",
+  "qty": 120,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2610-018",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2610134",
+  "date": "2026-10-13",
+  "qty": 120,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "부적합",
+    "reason": "일탈 DV-DEMO-018 미종결",
+    "remark": "일탈 DV-DEMO-018 미종결"
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2609-019",
+  "site": "PLANT-A",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2609265",
+  "date": "2026-09-26",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-020",
+  "site": "PLANT-B",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2607141",
+  "date": "2026-07-14",
+  "qty": 60,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "부적합",
+    "reason": "일탈 DV-DEMO-020 미종결",
+    "remark": "일탈 DV-DEMO-020 미종결"
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2610-021",
+  "site": "PLANT-B",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2610254",
+  "date": "2026-10-25",
+  "qty": 60,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-022",
+  "site": "PLANT-A",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2611174",
+  "date": "2026-11-17",
+  "qty": 60,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2610-023",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2610097",
+  "date": "2026-10-09",
+  "qty": 10,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2612-024",
+  "site": "PLANT-A",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2612011",
+  "date": "2026-12-01",
+  "qty": 120,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "보류",
+    "reason": "시험 번호 확인 중",
+    "remark": "시험 번호 확인 중"
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "보류",
+  "status": "출하 종료 안 함"
+ },
+ {
+  "request_no": "DEMO-Q2612-025",
+  "site": "PLANT-B",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2612036",
+  "date": "2026-12-03",
+  "qty": 10,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-026",
+  "site": "PLANT-B",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2607118",
+  "date": "2026-07-11",
+  "qty": 120,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-027",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2607079",
+  "date": "2026-07-07",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "보류",
+    "reason": "시험 번호 확인 중",
+    "remark": "시험 번호 확인 중"
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "보류",
+  "status": "출하 종료 안 함"
+ },
+ {
+  "request_no": "DEMO-Q2608-028",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2608178",
+  "date": "2026-08-17",
+  "qty": 120,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "보류",
+    "reason": "시험 번호 확인 중",
+    "remark": "시험 번호 확인 중"
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "보류",
+  "status": "출하 종료 안 함"
+ },
+ {
+  "request_no": "DEMO-Q2609-029",
+  "site": "PLANT-B",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2609045",
+  "date": "2026-09-04",
+  "qty": 10,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-030",
+  "site": "PLANT-B",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2608144",
+  "date": "2026-08-14",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-031",
+  "site": "PLANT-A",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2607185",
+  "date": "2026-07-18",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2607-032",
+  "site": "PLANT-B",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2607113",
+  "date": "2026-07-11",
+  "qty": 40,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-033",
+  "site": "PLANT-B",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2611269",
+  "date": "2026-11-26",
+  "qty": 10,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2609-034",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2609276",
+  "date": "2026-09-27",
+  "qty": 20,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2609-035",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2609103",
+  "date": "2026-09-10",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "보류",
+    "reason": "시험 번호 확인 중",
+    "remark": "시험 번호 확인 중"
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "보류",
+  "status": "출하 종료 안 함"
+ },
+ {
+  "request_no": "DEMO-Q2612-036",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2612032",
+  "date": "2026-12-03",
+  "qty": 40,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2612-037",
+  "site": "PLANT-A",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2612085",
+  "date": "2026-12-08",
+  "qty": 120,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "보류",
+    "reason": "시험 번호 확인 중",
+    "remark": "시험 번호 확인 중"
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "보류",
+  "status": "출하 종료 안 함"
+ },
+ {
+  "request_no": "DEMO-Q2609-038",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2609153",
+  "date": "2026-09-15",
+  "qty": 20,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-039",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2611158",
+  "date": "2026-11-15",
+  "qty": 40,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2610-040",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2610316",
+  "date": "2026-10-31",
+  "qty": 120,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2610-041",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2610087",
+  "date": "2026-10-08",
+  "qty": 60,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-042",
+  "site": "PLANT-B",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2608312",
+  "date": "2026-08-31",
+  "qty": 120,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "보류",
+    "reason": "시험 번호 확인 중",
+    "remark": "시험 번호 확인 중"
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "보류",
+  "status": "출하 종료 안 함"
+ },
+ {
+  "request_no": "DEMO-Q2608-043",
+  "site": "PLANT-A",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2608215",
+  "date": "2026-08-21",
+  "qty": 60,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2608-044",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2608059",
+  "date": "2026-08-05",
+  "qty": 40,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "부적합",
+    "reason": "일탈 DV-DEMO-044 미종결",
+    "remark": "일탈 DV-DEMO-044 미종결"
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2612-045",
+  "site": "PLANT-B",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2612059",
+  "date": "2026-12-05",
+  "qty": 20,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2612-046",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2612048",
+  "date": "2026-12-04",
+  "qty": 10,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-047",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2608129",
+  "date": "2026-08-12",
+  "qty": 120,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2610-048",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2610084",
+  "date": "2026-10-08",
+  "qty": 10,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2610-049",
+  "site": "PLANT-B",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2610238",
+  "date": "2026-10-23",
+  "qty": 40,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-050",
+  "site": "PLANT-B",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2608319",
+  "date": "2026-08-31",
+  "qty": 60,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2610-051",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2610015",
+  "date": "2026-10-01",
+  "qty": 60,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "부적합",
+    "reason": "일탈 DV-DEMO-051 미종결",
+    "remark": "일탈 DV-DEMO-051 미종결"
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2608-052",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2608304",
+  "date": "2026-08-30",
+  "qty": 120,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-053",
+  "site": "PLANT-A",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2611255",
+  "date": "2026-11-25",
+  "qty": 60,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-054",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2607141",
+  "date": "2026-07-14",
+  "qty": 60,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-055",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2607241",
+  "date": "2026-07-24",
+  "qty": 40,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-056",
+  "site": "PLANT-A",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2611072",
+  "date": "2026-11-07",
+  "qty": 40,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2612-057",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2612084",
+  "date": "2026-12-08",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-058",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2607272",
+  "date": "2026-07-27",
+  "qty": 10,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "부적합",
+    "reason": "출고 수량 10 박스가 출하 요청 20 박스와 다름",
+    "remark": "[가상] 포장 작업자 박하늘(사번 D-0388) 출고 수량 오기, 구두 경고 의견 첨부"
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2612-059",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2612063",
+  "date": "2026-12-06",
+  "qty": 40,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "보류",
+    "reason": "시험 번호 확인 중",
+    "remark": "시험 번호 확인 중"
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "보류",
+  "status": "출하 종료 안 함"
+ },
+ {
+  "request_no": "DEMO-Q2607-060",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2607297",
+  "date": "2026-07-29",
+  "qty": 60,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-061",
+  "site": "PLANT-A",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2608114",
+  "date": "2026-08-11",
+  "qty": 20,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2609-062",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2609017",
+  "date": "2026-09-01",
+  "qty": 10,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2612-063",
+  "site": "PLANT-A",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2612078",
+  "date": "2026-12-07",
+  "qty": 10,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-064",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2607135",
+  "date": "2026-07-13",
+  "qty": 60,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "부적합",
+    "reason": "출고 수량 60 박스가 출하 요청 70 박스와 다름",
+    "remark": "출고 수량 60 박스가 출하 요청 70 박스와 다름"
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2607-065",
+  "site": "PLANT-B",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2607208",
+  "date": "2026-07-20",
+  "qty": 60,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "부적합",
+    "reason": "유효 기한 표기 오류(표시안과 다름)",
+    "remark": "유효 기한 표기 오류(표시안과 다름)"
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2611-066",
+  "site": "PLANT-A",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2611308",
+  "date": "2026-11-30",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "부적합",
+    "reason": "일탈 DV-DEMO-066 미종결",
+    "remark": "일탈 DV-DEMO-066 미종결"
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2610-067",
+  "site": "PLANT-B",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2610197",
+  "date": "2026-10-19",
+  "qty": 60,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "부적합",
+    "reason": "일탈 DV-DEMO-067 미종결",
+    "remark": "일탈 DV-DEMO-067 미종결"
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2609-068",
+  "site": "PLANT-A",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2609294",
+  "date": "2026-09-29",
+  "qty": 10,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2609-069",
+  "site": "PLANT-B",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2609105",
+  "date": "2026-09-10",
+  "qty": 120,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "부적합",
+    "reason": "일탈 DV-DEMO-069 미종결",
+    "remark": "일탈 DV-DEMO-069 미종결"
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2610-070",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2610182",
+  "date": "2026-10-18",
+  "qty": 10,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2609-071",
+  "site": "PLANT-B",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2609029",
+  "date": "2026-09-02",
+  "qty": 10,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2612-072",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2612077",
+  "date": "2026-12-07",
+  "qty": 10,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-073",
+  "site": "PLANT-A",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2608126",
+  "date": "2026-08-12",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "부적합",
+    "reason": "출고 수량 60 박스가 출하 요청 70 박스와 다름",
+    "remark": "출고 수량 60 박스가 출하 요청 70 박스와 다름"
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2607-074",
+  "site": "PLANT-A",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2607057",
+  "date": "2026-07-05",
+  "qty": 60,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-075",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2611263",
+  "date": "2026-11-26",
+  "qty": 10,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2610-076",
+  "site": "PLANT-A",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2610264",
+  "date": "2026-10-26",
+  "qty": 60,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-077",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2608269",
+  "date": "2026-08-26",
+  "qty": 40,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2609-078",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2609063",
+  "date": "2026-09-06",
+  "qty": 20,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "부적합",
+    "reason": "유효 기한 표기 오류(표시안과 다름)",
+    "remark": "유효 기한 표기 오류(표시안과 다름)"
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "부적합",
+  "status": "출하 불가"
+ },
+ {
+  "request_no": "DEMO-Q2609-079",
+  "site": "PLANT-A",
+  "product": "DEMO-캡슐 50mg",
+  "form": "캡슐",
+  "storage": "실온",
+  "lot": "LOT2609309",
+  "date": "2026-09-30",
+  "qty": 60,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2608-080",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2608031",
+  "date": "2026-08-03",
+  "qty": 120,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-081",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2608122",
+  "date": "2026-08-12",
+  "qty": 120,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-082",
+  "site": "PLANT-A",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2608111",
+  "date": "2026-08-11",
+  "qty": 40,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "보류",
+    "reason": "시험 번호 확인 중",
+    "remark": "시험 번호 확인 중"
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "보류",
+  "status": "출하 종료 안 함"
+ },
+ {
+  "request_no": "DEMO-Q2608-083",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2608148",
+  "date": "2026-08-14",
+  "qty": 60,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2610-084",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2610062",
+  "date": "2026-10-06",
+  "qty": 60,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-085",
+  "site": "PLANT-A",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2611107",
+  "date": "2026-11-10",
+  "qty": 10,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-086",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2607025",
+  "date": "2026-07-02",
+  "qty": 120,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2608-087",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2608244",
+  "date": "2026-08-24",
+  "qty": 20,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-088",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2611108",
+  "date": "2026-11-10",
+  "qty": 10,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2610-089",
+  "site": "PLANT-B",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2610047",
+  "date": "2026-10-04",
+  "qty": 40,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2609-090",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2609096",
+  "date": "2026-09-09",
+  "qty": 60,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-091",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2611061",
+  "date": "2026-11-06",
+  "qty": 20,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "결재 대기(종료 전)"
+ },
+ {
+  "request_no": "DEMO-Q2610-092",
+  "site": "PLANT-B",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2610196",
+  "date": "2026-10-19",
+  "qty": 10,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "보류",
+    "reason": "시험 번호 확인 중",
+    "remark": "시험 번호 확인 중"
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "보류",
+  "status": "출하 종료 안 함"
+ },
+ {
+  "request_no": "DEMO-Q2608-093",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2608093",
+  "date": "2026-08-09",
+  "qty": 10,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-094",
+  "site": "PLANT-B",
+  "product": "DEMO-정 10mg",
+  "form": "정제",
+  "storage": "실온",
+  "lot": "LOT2611268",
+  "date": "2026-11-26",
+  "qty": 20,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2610-095",
+  "site": "PLANT-B",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2610246",
+  "date": "2026-10-24",
+  "qty": 120,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2609-096",
+  "site": "PLANT-B",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2609038",
+  "date": "2026-09-03",
+  "qty": 20,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2611-097",
+  "site": "PLANT-A",
+  "product": "DEMO-연고 20g",
+  "form": "연고",
+  "storage": "실온",
+  "lot": "LOT2611046",
+  "date": "2026-11-04",
+  "qty": 10,
+  "checker": "QA 김가람",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2607-098",
+  "site": "PLANT-A",
+  "product": "DEMO-주사 2mL",
+  "form": "주사제",
+  "storage": "냉장",
+  "lot": "LOT2607015",
+  "date": "2026-07-01",
+  "qty": 60,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2609-099",
+  "site": "PLANT-B",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2609163",
+  "date": "2026-09-16",
+  "qty": 20,
+  "checker": "QA 박다솜",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ },
+ {
+  "request_no": "DEMO-Q2612-100",
+  "site": "PLANT-B",
+  "product": "DEMO-시럽 100mL",
+  "form": "시럽",
+  "storage": "실온",
+  "lot": "LOT2612052",
+  "date": "2026-12-05",
+  "qty": 120,
+  "checker": "QA 이나래",
+  "items": [
+   {
+    "item": "제조(포장)기록서 완료",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "완제품 시험 결과 적합",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "미종결 일탈·OOS 없음",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "표시 기재 사항 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "포장 단위·출고 수량 일치",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   },
+   {
+    "item": "보관 조건(온도 기록) 기준 안",
+    "result": "적합",
+    "reason": null,
+    "remark": null
+   }
+  ],
+  "verdict": "적합",
+  "status": "출하 종료"
+ }
+]

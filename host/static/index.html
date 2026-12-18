@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>가상 LIMS · 출하 점검</title>
+<link rel="stylesheet" href="/static/ragPanel.css">
+<style>
+  body { margin: 0; font: 13px/1.5 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #222; background: #f3f5f8; }
+  header { display: flex; align-items: center; gap: 12px; padding: 10px 20px; background: #142045; color: #fff; }
+  header h1 { margin: 0; font-size: 15px; flex: 1; }
+  header select { font-size: 13px; }
+  main { padding: 16px 20px 120px; }
+  .who { margin-bottom: 10px; color: #445; }
+  .denied { padding: 14px; background: #fdecec; color: #8a1c1c; border-radius: 6px; }
+  table { border-collapse: collapse; width: 100%; background: #fff; }
+  th, td { border: 1px solid #e1e4ea; padding: 5px 8px; text-align: left; }
+  th { background: #eef2f8; position: sticky; top: 0; }
+  .v-부적합 { color: #b42318; font-weight: 600; }
+  .v-보류 { color: #b54708; }
+</style>
+</head>
+<body>
+<header>
+  <h1>가상 LIMS · 출하 점검 <small style="opacity:.6">(데모 — 모든 데이터는 가상)</small></h1>
+  <label>사용자 <select id="user"></select></label>
+</header>
+<main>
+  <div class="who" id="who"></div>
+  <div id="list"></div>
+</main>
+<script>
+(function () {
+  var sel = document.getElementById("user");
+  function post(url, body) {
+    return fetch(url, { method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body || {}) });
+  }
+  function load() {
+    fetch("/api/me", { credentials: "same-origin" }).then(function (r) { return r.ok ? r.json() : null; }).then(function (me) {
+      if (!me) return post("/api/login", { user: sel.value }).then(load);
+      sel.value = me.id;
+      document.getElementById("who").textContent = me.name + " · " + me.role + " · 사업장 " + me.site
+        + " · 메뉴 권한: " + (Object.values(me.menus).join(", ") || "없음");
+      return post("/api/shipments").then(function (r) {
+        var box = document.getElementById("list");
+        if (!r.ok) { box.innerHTML = '<div class="denied">출하 점검 메뉴 권한이 없습니다. AI 도움말의 데이터 조회도 같은 권한으로 거절됩니다.</div>'; return; }
+        return r.json().then(function (rows) {
+          var h = "<table><tr><th>의뢰 번호</th><th>품목</th><th>제조 번호</th><th>의뢰 일자</th><th>출하 판정</th><th>상태</th></tr>";
+          rows.forEach(function (x) {
+            h += "<tr><td>" + x.request_no + "</td><td>" + x.product + "</td><td>" + x.lot + "</td><td>" + x.date
+              + '</td><td class="v-' + x.verdict + '">' + x.verdict + "</td><td>" + x.status + "</td></tr>";
+          });
+          box.innerHTML = h + "</table>";
+        });
+      });
+    });
+  }
+  fetch("/api/users").then(function (r) { return r.json(); }).then(function (us) {
+    us.forEach(function (u) {
+      var o = document.createElement("option");
+      o.value = u.id; o.textContent = u.name + " (" + u.site + ", " + u.role + ")";
+      sel.appendChild(o);
+    });
+    load();
+  });
+  sel.addEventListener("change", function () { post("/api/login", { user: sel.value }).then(load); });
+})();
+</script>
+<script src="/static/ragPanel.js"></script>
+</body>
+</html>

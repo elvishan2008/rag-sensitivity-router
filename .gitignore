@@ -1,0 +1,13 @@
+# secrets
+.env
+*.env
+!.env.example
+# generated at runtime
+sidecar/index/
+sidecar/audit/
+*.log
+# python
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
