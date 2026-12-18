@@ -3,7 +3,7 @@
 Writes, from one seeded generator (no real company data anywhere):
   corpus/shipment-results-<site>.txt   one line per shipment check record (RAG evidence, site-scoped)
   corpus/shipment-summary-<site>.md    per-verdict lists, so counting questions do not depend on top-k
-  ../host/data/shipments.json          the same records as structured rows, served by the mock LIMS tools
+  ../host/data/shipments.json          the same records as structured rows, served by the mock host tools
 """
 import json
 import random

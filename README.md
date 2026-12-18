@@ -1,13 +1,14 @@
 # rag-sensitivity-router
 
-제약 LIMS(실험실 정보 관리 시스템) 화면에 붙이는 **AI 도움말 패널** 프로토타입입니다.
+업무 시스템 화면에 붙이는 **AI 도움말 패널** 프로토타입입니다.
 질문과 근거 자료, 도구 조회 결과의 **민감 등급을 판정해 답변 모델을 고릅니다.**
 일반 질문은 Claude API가 답하고, 인사·개인 식별·건강 정보가 섞이면 외부로 보내지 않고 로컬 LLM(Ollama Qwen)이 답합니다.
 
-> A sensitivity-routing RAG sidecar for a LIMS help panel: permission-filtered retrieval, tool calls that run with the
+> A sensitivity-routing RAG sidecar for an in-app help panel: permission-filtered retrieval, tool calls that run with the
 > user's own session, and automatic fallback to a local model whenever the question, evidence or a tool result is restricted.
 
-모든 문서와 데이터는 데모용으로 만든 **가상 데이터**입니다.
+도메인 규칙(문서, 등급, 질문 규칙, 식별자, 프롬프트, 도구)은 모두 프로필과 호스트 쪽 설정이라 다른 시스템에 그대로 옮길 수 있습니다.
+데모는 품질보증(QA) 출하 점검을 예시 도메인으로 쓰며, 모든 문서와 데이터는 **가상 데이터**입니다.
 
 ![panel](docs/panel.jpg)
 
@@ -22,7 +23,7 @@
 | 인사·징계 정보가 담긴 일탈 보고서 | 질문 규칙·근거 등급이 `restricted` → Claude 를 골랐어도 **로컬 Qwen 으로 강제** |
 | 도구 결과에 개인 식별 정보 | Claude 도구 루프를 **결과 전송 직전에 중단**하고 로컬 모델이 그 결과로 답변 |
 | 색인 제외 문서 (`index: exclude`) | 임베딩 자체를 하지 않아 어떤 질문으로도 검색되지 않음 |
-| 시험법 → 규격서 초안 | 시험법 문서에서 시험 항목·기준·단위를 JSON 으로 추출해 표로 |
+| 문서 → 구조화 초안 (선택) | 원문 문서에서 항목을 JSON 으로 뽑아 표로. 데모는 시험법 → 규격서 |
 
 모든 질문은 `sidecar/audit/rag-audit.jsonl` 에 남습니다. 누가 무엇을 물었는지, 어떤 근거가 어느 모델로 갔는지, 무엇이 걸러졌는지가 기록됩니다.
 
@@ -33,7 +34,7 @@ flowchart LR
   subgraph Browser
     P[AI 도움말 패널<br/>ragPanel.js]
   end
-  subgraph Host["호스트 (가상 LIMS, host/app.py)"]
+  subgraph Host["호스트 (가상 업무 시스템, host/app.py)"]
     S[세션·메뉴 권한·사업장]
     G[도구 관문<br/>/api/rag/tool/catalog · call]
   end
@@ -70,7 +71,7 @@ cp .env.example sidecar/.env && chmod 600 sidecar/.env   # ANTHROPIC_API_KEY 입
 
 # 터미널 1 — 사이드카 (첫 기동 때 색인 생성, CPU 에서 수 분)
 cd sidecar && ../.venv/bin/uvicorn app:app --host 127.0.0.1 --port 8765 --http h11
-# 터미널 2 — 가상 LIMS 호스트
+# 터미널 2 — 가상 호스트
 cd host && ../.venv/bin/uvicorn app:app --host 127.0.0.1 --port 8000
 ```
 
@@ -89,12 +90,31 @@ sidecar/
   app.py            검색·등급 판정·모델 라우팅·Claude 도구 루프·감사 (FastAPI)
   tools_client.py   호스트 도구 관문 호출 (세션 쿠키 전달만)
   make_corpus.py    가상 출하 기록 생성 (seed 고정)
-  profiles/demo.json  등급·질문 규칙·프롬프트·모델
+  profiles/demo.json  도메인 설정 (등급·질문 규칙·레코드·식별자·프롬프트·추출)
   corpus/           가상 SOP·일탈 보고서·시험법·출하 기록 (앞머리 sensitivity / site / index)
 host/
-  app.py            가상 LIMS: 세션, 출하 점검 목록, 도움말 중계, 도구 관문
-  static/           데모 화면, ragPanel.js/css
+  app.py            가상 업무 시스템: 세션, 출하 점검 목록, 도움말 중계, 도구 관문
+  static/           데모 화면(window.RAG_PANEL 로 패널 설정), ragPanel.js/css
 ```
+
+## 다른 도메인에 적용하기
+
+사이드카 코드는 고치지 않습니다. 아래 세 곳만 바꿉니다.
+
+1. **프로필** `sidecar/profiles/<이름>.json` 을 만들고 `RAG_PROFILE=<이름>` 으로 고릅니다.
+
+   | 키 | 뜻 |
+   |---|---|
+   | `corpus_dir`, `index_dir` | 문서 폴더와 색인 폴더 |
+   | `levels`, `level_labels`, `local_only_level` | 민감 등급 체계와, 이 등급부터 로컬 모델로 보내는 기준 |
+   | `question_rules` | `[등급, 사유, 정규식]` — 질문과 도구 결과 값에 같이 적용 |
+   | `records` | `.txt` 레코드 파일(한 줄 한 건)의 제목 정규식, 임베딩 전 지울 상용구 정규식 |
+   | `identifier_pattern` | 질문 속 문서·레코드 번호. 일치하는 청크에 가중치 |
+   | `system`, `tool_hint` | 답변 프롬프트, 도구가 있을 때 덧붙일 지시 |
+   | `extract` (선택) | 구조화 추출: 대상 파일 glob, id 정규식, 지시, 출력 열 |
+
+2. **문서** 앞머리에 `sensitivity`(등급), `site`(볼 수 있는 조직 단위), `index: exclude`(색인 제외)를 씁니다.
+3. **호스트**에서 세 가지를 구현합니다. ① 세션을 확인하고 `/ask` 로 중계하면서 사용자의 `site` 와 세션 쿠키를 넘긴다. ② `/api/rag/tool/catalog` 와 `/api/rag/tool/call` 에서 기존 화면 조회를 도구로 내보내고, 호출마다 메뉴 권한을 검사한다. ③ 페이지에서 `window.RAG_PANEL`(제목·안내·예시 질문)을 정하고 `ragPanel.js` 를 읽는다. `host/app.py` 가 FastAPI 로 쓴 참고 구현이고, Spring 같은 다른 웹 프레임워크에서도 같은 엔드포인트 세 개만 만들면 됩니다.
 
 ## 설계 메모
 

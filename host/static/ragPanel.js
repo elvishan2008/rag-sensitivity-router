@@ -1,20 +1,16 @@
 /**
- * AI help panel. Any page of the host can load it (one <script> + one <link>).
+ * AI help panel. Any page of a host application can load it (one <script> + one <link>, optional window.RAG_PANEL).
  * question -> /api/rag/ask (host checks the session, then relays to the local RAG sidecar) -> answer + evidence + routing.
  */
 (function () {
   if (window.__ragPanelLoaded) return;
   window.__ragPanelLoaded = true;
 
-  var EXAMPLES = [
-    "결재를 쓰는 메뉴에서 결재 없이 출하 종료할 수 있어?",
-    "2026년 10월 출하 판정 부적합은 몇 건이고 어떤 의뢰야?",
-    // sensitivity: restricted -> never sent to the external model / other site's document -> filtered before search
-    "DV-DEMO-013 일탈 조사에서 관련 작업자와 인사 조치 의견은?",
-    "DV-B-007 일탈 원인과 조치 알려줘",
-    // tool result classified restricted -> the Claude tool loop stops and the local model answers
-    "DEMO-Q2607-058 의 출하 점검 항목별 결과와 비고 보여줘"
-  ];
+  // Page-level settings: the host page sets window.RAG_PANEL before loading this script.
+  //   { title, subtitle, hint, tooltip, examples: [question, ...], apiBase }
+  var CFG = window.RAG_PANEL || {};
+  var API = CFG.apiBase || "/api/rag";
+  var EXAMPLES = CFG.examples || [];
   var LEVEL_LABEL = { "public": "공개", "internal": "내부", "restricted": "제한", "secret": "비밀" };
 
   function el(tag, cls, text) {
@@ -25,15 +21,15 @@
   }
 
   function build() {
-    var fab = el("button", "rag-fab", "AI 도움말");
+    var fab = el("button", "rag-fab", CFG.title || "AI 도움말");
     fab.type = "button";
-    fab.title = "출하 점검 SOP·데이터 질문";
+    fab.title = CFG.tooltip || "문서·데이터 질문";
 
     var panel = el("div", "rag-panel");
     panel.style.display = "none";
     var head = el("div", "rag-head");
-    head.appendChild(el("span", "rag-title", "AI 도움말"));
-    head.appendChild(el("span", "rag-sub", "임베딩 bge-m3(로컬) · 답변 Claude · 제한 등급은 로컬 Qwen"));
+    head.appendChild(el("span", "rag-title", CFG.title || "AI 도움말"));
+    head.appendChild(el("span", "rag-sub", CFG.subtitle || "답변 Claude · 제한 등급은 로컬 모델"));
     var close = el("button", "rag-close", "×");
     close.type = "button";
     head.appendChild(close);
@@ -46,23 +42,37 @@
       c.addEventListener("click", function () { input.value = q; send(); });
       chips.appendChild(c);
     });
-    log.appendChild(el("div", "rag-hint", "출하 점검 SOP·일탈 보고서·출하 기록에서 찾거나, 내 권한으로 LIMS 를 조회해 답합니다. 모든 데이터는 가상입니다."));
+    if (CFG.hint) log.appendChild(el("div", "rag-hint", CFG.hint));
     log.appendChild(chips);
 
     var llmSel = el("select", "rag-llm");
     [["claude", "답변 모델: Claude"], ["local", "답변 모델: Qwen(로컬)"]].forEach(function (o) {
       var op = el("option", null, o[1]); op.value = o[0]; llmSel.appendChild(op);
     });
+    // optional structured extraction (sidecar profile "extract"): hidden when the profile has none
     var specRow = el("div", "rag-spec-row");
+    specRow.style.display = "none";
     var methodSel = el("select", "rag-method");
-    var specBtn = el("button", "rag-chip", "규격서 초안 생성");
+    var specLbl = el("span", "rag-spec-lbl");
+    var specBtn = el("button", "rag-chip");
     specBtn.type = "button";
-    specRow.appendChild(el("span", "rag-spec-lbl", "시험법 → 규격서"));
+    specRow.appendChild(specLbl);
     specRow.appendChild(methodSel);
     specRow.appendChild(specBtn);
-    fetch("/api/rag/methods", { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "same-origin", body: "{}" }).then(function (r) { return r.json(); }).then(function (list) {
-      (list || []).forEach(function (m) { var op = el("option", null, m.title.replace(/\s*\(가상 문서\)/, "")); op.value = m.id; methodSel.appendChild(op); });
-    }).catch(function () { specRow.style.display = "none"; });
+    var extractCfg = null, extractLoaded = false;
+    // loaded on first open, not at page load: the user's session may not exist yet when the script runs
+    function loadExtract() {
+      if (extractLoaded) return;
+      extractLoaded = true;
+      fetch(API + "/extract/sources", { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "same-origin", body: "{}" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (cfg) {
+      if (!cfg || !(cfg.sources || []).length) return;
+      extractCfg = cfg;
+      specLbl.textContent = cfg.label;
+      specBtn.textContent = cfg.button;
+      cfg.sources.forEach(function (m) { var op = el("option", null, m.title); op.value = m.id; methodSel.appendChild(op); });
+      specRow.style.display = "";
+    }).catch(function () { extractLoaded = false; });
+    }
 
     var form = el("div", "rag-form");
     var input = el("textarea", "rag-input");
@@ -85,7 +95,7 @@
     fab.addEventListener("click", function () {
       var open = panel.style.display === "none";
       panel.style.display = open ? "flex" : "none";
-      if (open) input.focus();
+      if (open) { loadExtract(); input.focus(); }
     });
     close.addEventListener("click", function () { panel.style.display = "none"; });
     btn.addEventListener("click", send);
@@ -108,7 +118,7 @@
       var slow = setTimeout(function () {
         pending.textContent = "답을 쓰는 중… 제한 등급 질문은 외부로 보내지 않고 로컬 모델이 답하므로 CPU 에서는 1~3분 걸릴 수 있습니다.";
       }, 8000);
-      fetch("/api/rag/ask", {
+      fetch(API + "/ask", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         credentials: "same-origin",
@@ -123,33 +133,34 @@
     specBtn.addEventListener("click", function () {
       if (busy || !methodSel.value) return;
       busy = true; btn.disabled = true;
-      log.appendChild(el("div", "rag-q", "규격서 초안: " + methodSel.options[methodSel.selectedIndex].text));
-      var box = el("div", "rag-a rag-pending", "시험법에서 규격 항목을 뽑는 중…");
+      log.appendChild(el("div", "rag-q", extractCfg.button + ": " + methodSel.options[methodSel.selectedIndex].text));
+      var box = el("div", "rag-a rag-pending", "문서에서 항목을 뽑는 중…");
       log.appendChild(box); log.scrollTop = log.scrollHeight;
-      fetch("/api/rag/spec", { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "same-origin",
-        body: JSON.stringify({ method: methodSel.value, llm: llmSel.value }) })
+      fetch(API + "/extract", { method: "POST", headers: { "Content-Type": "application/json" }, credentials: "same-origin",
+        body: JSON.stringify({ source: methodSel.value, llm: llmSel.value }) })
         .then(function (r) { return r.json(); })
         .then(function (d) { renderSpec(box, d); })
-        .catch(function () { box.className = "rag-a rag-warn"; box.textContent = "규격서 초안을 만들지 못했습니다."; })
+        .catch(function () { box.className = "rag-a rag-warn"; box.textContent = "초안을 만들지 못했습니다."; })
         .then(function () { busy = false; btn.disabled = false; log.scrollTop = log.scrollHeight; });
     });
 
     function renderSpec(box, d) {
       box.className = "rag-a" + (d.status === "ok" ? "" : " rag-warn");
       box.textContent = "";
-      if (d.status !== "ok" || !d.spec) { box.textContent = d.answer || ("초안 생성에 실패했습니다(" + d.status + ")."); return; }
+      if (d.status !== "ok" || !d.draft) { box.textContent = d.answer || ("초안 생성에 실패했습니다(" + d.status + ")."); return; }
+      var cols = extractCfg.columns;  // [[key, header], ...] from the profile
       var tbl = el("table", "rag-spec");
       var hr = el("tr");
-      ["시험 항목", "기준", "시험 방법", "단위", "근거 절"].forEach(function (h) { hr.appendChild(el("th", null, h)); });
+      cols.forEach(function (c) { hr.appendChild(el("th", null, c[1])); });
       tbl.appendChild(hr);
-      (d.spec.items || []).forEach(function (it) {
+      (d.draft.items || []).forEach(function (it) {
         var tr = el("tr");
-        [it.item, it.criterion, it.method, it.unit, it.section].forEach(function (v) { tr.appendChild(el("td", null, v == null ? "" : String(v))); });
+        cols.forEach(function (c) { var v = it[c[0]]; tr.appendChild(el("td", null, v == null ? "" : String(v))); });
         tbl.appendChild(tr);
       });
-      box.appendChild(el("div", "rag-text", (d.spec.title || "규격서 초안") + " · " + d.llm + " · " + d.seconds + "초"));
+      box.appendChild(el("div", "rag-text", (d.draft.title || "초안") + " · " + d.llm + " · " + d.seconds + "초"));
       box.appendChild(tbl);
-      box.appendChild(el("div", "rag-hint", "AI 초안입니다. 시험법 원문과 대조해 검토·확정하세요."));
+      box.appendChild(el("div", "rag-hint", "AI 초안입니다. 원문과 대조해 검토·확정하세요."));
     }
 
     /** Sensitivity level, answering model and permission-filter result (sidecar `route`). */
@@ -157,7 +168,7 @@
       if (!r) return;
       var who = r.llm === "claude" ? "답변 Claude(외부 API)" : "답변 로컬 Qwen(이 PC 밖으로 안 나감)";
       var line = el("div", "rag-route" + (r.forced_local ? " rag-route-local" : ""));
-      line.appendChild(el("b", null, "민감 등급 " + (r.level_ko || r.level)));
+      line.appendChild(el("b", null, "민감 등급 " + (r.level_label || r.level)));
       line.appendChild(document.createTextNode(" · " + who + (r.site ? " · " + r.site + " 권한 자료만 검색" : "")));
       if (r.forced_local) {
         line.appendChild(el("div", null, (r.stage === "tool"

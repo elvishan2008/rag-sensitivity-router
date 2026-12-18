@@ -1,4 +1,4 @@
-"""Sensitivity-routing RAG sidecar for a LIMS help panel.
+"""Sensitivity-routing RAG sidecar for an in-app help panel.
 
 Embeddings: local Ollama (bge-m3). Answers: Claude API, or a local Ollama model (Qwen) when the question,
 its evidence or a tool result is classified as restricted - that data never leaves the machine.
@@ -35,6 +35,7 @@ log = logging.getLogger("rag")
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
 SYSTEM = PROFILE["system"]
+TOOL_HINT = PROFILE.get("tool_hint", "")  # appended to the system prompt when the host offers tools
 
 
 # ---------- corpus, sensitivity metadata and index ----------
@@ -48,7 +49,13 @@ SYSTEM = PROFILE["system"]
 LEVELS = PROFILE["levels"]
 LOCAL_ONLY_LEVEL = LEVELS[PROFILE["local_only_level"]]  # this level and above never goes to the external model
 RESTRICTED_MIN_SCORE = PROFILE["restricted_min_score"]  # cosine; identifier hits add 1.0
-LEVEL_KO = PROFILE["level_ko"]
+LEVEL_LABEL = PROFILE["level_labels"]
+# record files (.txt, one record per line): regex whose group 1 is the record id (chunk title),
+# and an optional regex removed before embedding (boilerplate every record shares)
+RECORD_TITLE = PROFILE.get("records", {}).get("title_pattern")
+RECORD_STRIP = PROFILE.get("records", {}).get("embed_strip_pattern")
+# exact identifiers in a question (document and record numbers) - vectors alone miss them
+IDENTIFIER = PROFILE.get("identifier_pattern")
 INDEX_VERSION = 2  # bump when chunk metadata changes so an old index is rebuilt
 EXCLUDED = []  # files skipped by `index: exclude`, shown in /health
 
@@ -75,9 +82,9 @@ def chunk_corpus():
         if path.suffix == ".txt":  # one record per line
             for line in text.splitlines():
                 if line.strip():
-                    rec = re.search(r"의뢰 번호 (\S+?),", line)
-                    # records differ only in the few non-pass items: embed those, not the six "적합" lines
-                    key = re.sub(r"[^;—]+?: 적합(; |\.)", "", line.strip())
+                    rec = re.search(RECORD_TITLE, line) if RECORD_TITLE else None
+                    # records that differ only in a few fields embed better without the boilerplate they share
+                    key = re.sub(RECORD_STRIP, "", line.strip()) if RECORD_STRIP else line.strip()
                     chunks.append({"source": path.name, "title": rec.group(1) if rec else path.stem,
                                    "text": line.strip(), "embed": key})
             for c in chunks[start:]:
@@ -148,8 +155,7 @@ def search(question, k=TOP_K, site=None):
     (titles only, for the audit log and the demo panel)."""
     q = embed([question])[0]
     scores = VECS @ q
-    # exact identifiers (DEMO-Q2607-058, LOT..., DV-DEMO-013) - vectors alone miss them
-    for ident in set(re.findall(r"[A-Z]{2,}[A-Z0-9]*(?:-[A-Z0-9]+)+|LOT\d+", question)):
+    for ident in set(re.findall(IDENTIFIER, question)) if IDENTIFIER else ():
         for i, c in enumerate(CHUNKS):
             if ident in c["text"] or ident in c["title"]:  # title carries the document name, so every section of a report matches
                 scores[i] += 1.0
@@ -179,7 +185,7 @@ def classify(question, hits):
     for n, h in enumerate(hits, 1):
         lv = h.get("sensitivity", "public")
         if LEVELS[lv] >= LOCAL_ONLY_LEVEL:
-            reasons.append(f"근거 [{n}] {LEVEL_KO[lv]} 등급")
+            reasons.append(f"근거 [{n}] {LEVEL_LABEL[lv]} 등급")
         level = max(level, lv, key=LEVELS.get)
     return level, reasons
 
@@ -299,7 +305,7 @@ def answer(question, hits, cookie=None, trace=None):
                 betas=["server-side-fallback-2026-07-01"],
                 fallbacks="default",
                 output_config={"effort": "low"},
-                system=SYSTEM + (tools_client.SYSTEM_HINT if tools else ""),
+                system=SYSTEM + (TOOL_HINT if tools else ""),
                 messages=msgs,
                 **({"tools": tools} if tools else {}),
             )
@@ -344,13 +350,15 @@ def answer(question, hits, cookie=None, trace=None):
 
 app = FastAPI(title="Sensitivity-routing RAG sidecar")
 
-# ---------- spec draft from a test method ----------
+# ---------- structured extraction (optional, profile "extract") ----------
+# Turns one source document into a JSON draft (e.g. a test method into a specification table).
+# The profile names the source files, how to find their id, the instruction, the prompt and the output columns.
 
-SPEC_SYSTEM = PROFILE["spec_system"]
+EXTRACT = PROFILE.get("extract")
 
 
-def method_files():
-    return sorted(p for p in CORPUS.glob("method-*.md"))
+def extract_files():
+    return sorted(CORPUS.glob(EXTRACT["glob"])) if EXTRACT else []
 
 
 def parse_json(text):
@@ -358,17 +366,17 @@ def parse_json(text):
     return json.loads(m.group(0)) if m else None
 
 
-def spec_draft(method_id, llm):
-    path = next((p for p in method_files() if method_id in p.read_text(encoding="utf-8")), None)
+def extract_draft(source_id, llm):
+    path = next((p for p in extract_files() if source_id in p.read_text(encoding="utf-8")), None)
     if path is None:
-        return None, "no-method"
+        return None, "no-source"
     doc = path.read_text(encoding="utf-8")
-    user = f"<method>\n{doc}\n</method>\n\n위 시험법에서 규격서 초안을 JSON 으로 만들어라."
+    user = f"<source>\n{doc}\n</source>\n\n{EXTRACT['instruction']}"
     if llm and llm != "claude":
         r = httpx.post(f"{OLLAMA}/api/chat", timeout=900, json={
             "model": LOCAL_MODEL if llm == "local" else llm, "stream": False, "format": "json",
             "options": {"temperature": 0.1, "num_ctx": 8192},
-            "messages": [{"role": "system", "content": SPEC_SYSTEM}, {"role": "user", "content": user}]})
+            "messages": [{"role": "system", "content": EXTRACT["system"]}, {"role": "user", "content": user}]})
         r.raise_for_status()
         raw = r.json()["message"]["content"]
     else:
@@ -377,7 +385,7 @@ def spec_draft(method_id, llm):
             return None, "no-key"
         resp = client.beta.messages.create(
             model=CLAUDE_MODEL, max_tokens=4000, betas=["server-side-fallback-2026-07-01"], fallbacks="default",
-            output_config={"effort": "low"}, system=SPEC_SYSTEM, messages=[{"role": "user", "content": user}])
+            output_config={"effort": "low"}, system=EXTRACT["system"], messages=[{"role": "user", "content": user}])
         raw = "".join(b.text for b in resp.content if b.type == "text")
     try:
         data = parse_json(raw)
@@ -386,30 +394,38 @@ def spec_draft(method_id, llm):
     return (data, "ok") if data else (None, "bad-json")
 
 
-class Spec(BaseModel):
-    method: str = Field(min_length=1, max_length=60)
+class Extract(BaseModel):
+    source: str = Field(min_length=1, max_length=60)
     user: str | None = None
     llm: str | None = None
 
 
-@app.post("/methods")
-def methods():
-    return [{"id": re.search(r"TM-DEMO-\d+", p.read_text(encoding="utf-8")).group(0),
-             "title": p.read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip()} for p in method_files()]
+@app.post("/extract/sources")
+def extract_sources():
+    """Panel config for the extraction row: label, output columns and the selectable sources ([] = hide the row)."""
+    if not EXTRACT:
+        return {"sources": []}
+    out = []
+    for p in extract_files():
+        text = p.read_text(encoding="utf-8")
+        m = re.search(EXTRACT["id_pattern"], text)
+        if m:
+            out.append({"id": m.group(0), "title": text.splitlines()[0].lstrip("# ").strip()})
+    return {"label": EXTRACT["label"], "button": EXTRACT["button"], "columns": EXTRACT["columns"], "sources": out}
 
 
-@app.post("/spec")
-def spec(body: Spec):
+@app.post("/extract")
+def extract(body: Extract):
     t0 = time.time()
     try:
-        data, status = spec_draft(body.method, body.llm)
+        data, status = extract_draft(body.source, body.llm)
     except httpx.HTTPError as e:
-        log.error("spec llm failed: %s", e)
+        log.error("extract llm failed: %s", e)
         data, status = None, "local-error"
-    log.info("spec user=%s method=%s llm=%s status=%s", body.user, body.method, body.llm, status)
-    audit({"kind": "spec", "user": body.user, "method": body.method, "llm": body.llm or "claude", "status": status,
+    log.info("extract user=%s source=%s llm=%s status=%s", body.user, body.source, body.llm, status)
+    audit({"kind": "extract", "user": body.user, "source": body.source, "llm": body.llm or "claude", "status": status,
            "seconds": round(time.time() - t0, 1)})
-    return {"status": status, "llm": body.llm or "claude", "seconds": round(time.time() - t0, 1), "spec": data}
+    return {"status": status, "llm": body.llm or "claude", "seconds": round(time.time() - t0, 1), "draft": data}
 
 
 # ---------- API ----------
@@ -491,7 +507,7 @@ def ask(body: Ask):
         "llm": llm,
         "seconds": took,
         "tools": trace,
-        "route": {"level": level, "level_ko": LEVEL_KO[level], "reasons": reasons, "requested": requested,
+        "route": {"level": level, "level_label": LEVEL_LABEL[level], "reasons": reasons, "requested": requested,
                   "llm": llm, "forced_local": forced, "stage": stage, "blocked": len(blocked), "site": body.site, "audit_id": audit_id},
         "answer": text or messages.get(status, f"답변 생성에 실패했습니다({status})."),
         "sources": [{"n": n, "title": h["title"], "source": h["source"], "score": round(h["score"], 3),

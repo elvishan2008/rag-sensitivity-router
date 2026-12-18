@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<title>가상 LIMS · 출하 점검</title>
+<title>가상 업무 시스템 · 출하 점검</title>
 <link rel="stylesheet" href="/static/ragPanel.css">
 <style>
   body { margin: 0; font: 13px/1.5 -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #222; background: #f3f5f8; }
@@ -21,7 +21,7 @@
 </head>
 <body>
 <header>
-  <h1>가상 LIMS · 출하 점검 <small style="opacity:.6">(데모 — 모든 데이터는 가상)</small></h1>
+  <h1>가상 업무 시스템 · 출하 점검 <small style="opacity:.6">(데모 — 모든 데이터는 가상)</small></h1>
   <label>사용자 <select id="user"></select></label>
 </header>
 <main>
@@ -65,6 +65,22 @@
   });
   sel.addEventListener("change", function () { post("/api/login", { user: sel.value }).then(load); });
 })();
+</script>
+<script>
+  // panel settings for this page; another system only changes this block and the sidecar profile
+  window.RAG_PANEL = {
+    title: "AI 도움말",
+    subtitle: "임베딩 bge-m3(로컬) · 답변 Claude · 제한 등급은 로컬 Qwen",
+    tooltip: "출하 점검 SOP·데이터 질문",
+    hint: "출하 점검 SOP·일탈 보고서·출하 기록에서 찾거나, 내 권한으로 시스템을 조회해 답합니다. 모든 데이터는 가상입니다.",
+    examples: [
+      "결재를 쓰는 메뉴에서 결재 없이 출하 종료할 수 있어?",
+      "2026년 10월 출하 판정 부적합은 몇 건이고 어떤 의뢰야?",
+      "DV-DEMO-013 일탈 조사에서 관련 작업자와 인사 조치 의견은?",
+      "DV-B-007 일탈 원인과 조치 알려줘",
+      "DEMO-Q2607-058 의 출하 점검 항목별 결과와 비고 보여줘"
+    ]
+  };
 </script>
 <script src="/static/ragPanel.js"></script>
 </body>
